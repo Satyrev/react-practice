@@ -1,12 +1,16 @@
 import { useState } from 'react'
 
 function App() {
-  const [number, setNumber] = useState(0);
+  const [value, setValue] = useState(0);
+
+  const increaseCount = () => {
+    setValue(value + 1);
+  }
 
   return (
     <div>
-      <h1>testing</h1>
-      <button onClick={() => setNumber(number+1)}>{number}</button>
+      <p>testing</p>
+      <button onClick={(increaseCount)}>{value}</button>
     </div>
   )
 }
